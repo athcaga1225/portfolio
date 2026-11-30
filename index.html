@@ -6,7 +6,7 @@
 <link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<title>林沐 Lin Mu 作品集</title>
+<title>Portfolio — Web · Visual · Motion</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -103,7 +103,7 @@ img,svg{max-width:100%}
 
 /* hero */
 .hero{padding-top:84px;padding-bottom:clamp(40px,6vw,96px)}
-.wm{display:flex;justify-content:space-between;font:800 clamp(78px,19vw,340px)/.86 var(--disp);font-stretch:125%;letter-spacing:-.045em;margin:0;user-select:none}
+.wm{display:flex;justify-content:space-between;font:800 clamp(40px,10.4vw,190px)/.86 var(--disp);font-stretch:125%;letter-spacing:-.045em;margin:0;user-select:none}
 .wm .ch{display:block;overflow:hidden;padding:0 .02em .04em}
 .wm .ch>span{display:block;transform:translateY(105%);transition:transform 1.3s var(--ease);transition-delay:calc(var(--d)*80ms)}
 .ready .wm .ch>span{transform:none}
@@ -437,7 +437,7 @@ figcaption.fc{font:600 13px var(--disp);color:var(--mute);margin-top:10px}
 <a class="skip" href="#works">跳到作品</a>
 <header class="nav">
  <div class="wrap">
-  <a class="logo" href="#top" aria-label="林沐 Lin Mu 回到頂部"><i></i>Lin Mu 林沐</a>
+  <a class="logo" href="#top" aria-label="Portfolio 回到頂部"><i></i>Portfolio</a>
   <nav class="links" aria-label="主要">
    <a href="#works">Crate<small>作品</small></a>
    <a href="#playing">Now playing<small>精選</small></a>
@@ -457,10 +457,10 @@ figcaption.fc{font:600 13px var(--disp);color:var(--mute);margin-top:10px}
 <main>
 <section class="hero" id="top">
  <div class="wrap">
-  <h1 class="wm" aria-label="Lin Mu 林沐"><span class="ch" style="--d:0"><span>L</span></span><span class="ch" style="--d:1"><span>I</span></span><span class="ch" style="--d:2"><span>N</span></span><span class="ch" style="--d:3;width:.18em"><span>&nbsp;</span></span><span class="ch" style="--d:4"><span>M</span></span><span class="ch" style="--d:5"><span>U</span></span></h1>
+  <h1 class="wm" aria-label="Portfolio"><span class="ch" style="--d:0"><span>P</span></span><span class="ch" style="--d:1"><span>O</span></span><span class="ch" style="--d:2"><span>R</span></span><span class="ch" style="--d:3"><span>T</span></span><span class="ch" style="--d:4"><span>F</span></span><span class="ch" style="--d:5"><span>O</span></span><span class="ch" style="--d:6"><span>L</span></span><span class="ch" style="--d:7"><span>I</span></span><span class="ch" style="--d:8"><span>O</span></span></h1>
   <div class="hg">
    <div class="hinfo">
-    <p class="lead rt">林沐，台北的視覺與互動設計師。為品牌做網站、主視覺與動態，這裡收錄 2019 到 2026 年的 <b id="totalN">11</b> 張作品，依「播放速度」分類。</p>
+    <p class="lead rt">台北的視覺與互動設計師。為品牌做網站、主視覺與動態，這裡收錄 2019 到 2026 年的 <b id="totalN">11</b> 張作品，依「播放速度」分類。</p>
     <ul class="speeds rt" id="speeds"></ul>
    </div>
    <div class="hstage" id="hstage">
@@ -551,7 +551,7 @@ figcaption.fc{font:600 13px var(--disp);color:var(--mute);margin-top:10px}
  </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 林沐 Lin Mu · 台北</span><span>作品與客戶名稱皆為示意內容</span><a href="#top">回到 A 面</a></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Portfolio · 台北</span><span>作品與客戶名稱皆為示意內容</span><a href="#top">回到 A 面</a></div></footer>
 
 <div class="flo" id="flo" aria-hidden="true"></div>
 <div class="menu" id="menu" hidden>
@@ -841,7 +841,7 @@ const dlg=$('#dlg'),dlgIn=$('#dlgIn'),TITLE=document.title,docEl=document.docume
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#lm-"]');if(a){origin=[e.clientX||innerWidth/2,e.clientY||innerHeight/2];opener=a}},true);
 function openP(p){
  const was=!!cur;cur=p;[...players].forEach(pl=>{if(!pl.el.isConnected||dlgIn.contains(pl.el)){play(pl,false);players.delete(pl)}});
- dlgIn.innerHTML=detail(p);prep(dlgIn);document.title=`${p.t} · 林沐`;
+ dlgIn.innerHTML=detail(p);prep(dlgIn);document.title=`${p.t} · Portfolio`;
  if(!was){const o=origin||[innerWidth/2,innerHeight/2];dlg.style.setProperty('--ox',o[0]+'px');dlg.style.setProperty('--oy',o[1]+'px');dlg.hidden=false;dlg.scrollTop=0;docEl.classList.add('lock');requestAnimationFrame(()=>requestAnimationFrame(()=>dlg.classList.add('on')));setTimeout(()=>$('#dx').focus({preventScroll:true}),60)}
  else{dlg.scrollTop=0}
  origin=null;
