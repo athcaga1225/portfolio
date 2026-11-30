@@ -11,7 +11,7 @@ content:
     path: v2/site.json
     fields:
       - name: name
-        label: 名字（左上角、頁尾、分頁標題）
+        label: 網站名稱（左上角、頁尾、分頁標題）
         type: string
         required: true
       - name: email
